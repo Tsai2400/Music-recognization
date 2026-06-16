@@ -1,0 +1,15 @@
+# MATLAB temporary files
+*.asv
+*.mat
+*.mex*
+*.slxc
+*.slxp
+*.log
+
+# Windows thumbnail database
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# OS metadata
+.DS_Store
